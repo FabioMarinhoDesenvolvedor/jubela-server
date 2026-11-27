@@ -9,7 +9,7 @@ O sistema implementa a estrutura de uma loja online com catálogo de produtos, c
 
 ## 📌 Status
 
-🚧 Em Desenvolvimento
+✔️ Finalizado
 
 ## 🚀 Stack Tecnológica
 
